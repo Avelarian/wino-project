@@ -11,10 +11,10 @@
    },
    "dependencies": {
       "graphql-import": "^0.7.1",
-      "graphql-yoga": "^1.18.3",
-      "pg": "^7.14.0",
+      "graphql-yoga": "^6.2.1",
+      "pg": "^8.23.1",
       "reflect-metadata": "^0.1.13",
-      "typeorm": "0.2.21"
+      "typeorm": "0.3.31"
    },
    "scripts": {
       "start": "nodemon --exec ts-node --files src/index.ts",
